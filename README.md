@@ -30,7 +30,7 @@ Building modern web applications and exploring intelligent technologies.
 
 ### 🛠️ Tech Stack
 
-<div align="center">
+
 
 #### 💻 Frontend Development
 
@@ -60,13 +60,13 @@ Building modern web applications and exploring intelligent technologies.
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
-</div>
+
 
 ---
 
 ### 🌱 Currently Exploring
 
-<div align="center">
+
 
 #### 🐍 Programming
 
@@ -91,7 +91,7 @@ Building modern web applications and exploring intelligent technologies.
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Scikit--Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-</div>
+
 
 ---
 
